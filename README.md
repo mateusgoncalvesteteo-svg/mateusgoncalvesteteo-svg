@@ -79,6 +79,10 @@ Jogo de Damas completo com persistÃªncia de dados, algoritmos de busca e ordenaÃ
   <img src="https://github-readme-stats.vercel.app/api?username=mateusgoncalvesteteo-svg&show_icons=true&theme=dark&hide=contribs,prs" height="170">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mateusgoncalvesteteo-svg&theme=dark&layout=compact" height="170">
 </p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mateusgoncalvesteteo-svg&theme=dark" height="170">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mateusgoncalvesteteo-svg&theme=react-dark" height="170">
+</p>
 
 ---
 
